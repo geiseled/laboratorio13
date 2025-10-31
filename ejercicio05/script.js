@@ -3,9 +3,9 @@
 // Ejercicio 5: Funcion que recibe una oracion y devuelve las palabras en mayusculas y ordenadas alfabeticamente
 
 function reordenarPalabras(oracion) {
-    let palabras = oracion.split(" ");      // separa las palabras
+    let palabras = oracion.split(" "); // separa las palabras
     let mayusculas = palabras.map(p => p.toUpperCase()); // convierte a mayusculas
-    return mayusculas.sort();               // ordena alfabeticamente
+    return mayusculas.sort();  // ordena alfabeticamente
 }
 
 // Prueba
